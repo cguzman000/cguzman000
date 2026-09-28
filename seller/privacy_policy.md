@@ -10,9 +10,9 @@ Al utilizar nuestra aplicación, aceptas la recopilación y el uso de informaci�
 
 El responsable del tratamiento de tus datos es:
 
-**[Tu Nombre Completo o Nombre de tu Empresa]**
-**Correo electrónico de contacto:** [Tu correo electrónico de contacto para temas de privacidad]
-**Sitio web:** [Tu sitio web, si aplica]
+**Carlos Guzmán Oñate**
+**Correo electrónico de contacto:** seller.soporte.app@gmail.com
+**Sitio web:** https://cguzman000.github.io/seller
 
 ### 2. Información que Recopilamos
 
@@ -67,7 +67,7 @@ Tienes derecho a:
 
 *   **Acceder y Actualizar tus datos:** Puedes ver y modificar la mayoría de tu información directamente desde la aplicación (por ejemplo, editando un cliente, un producto o la configuración de tu empresa).
 *   **Eliminar tus datos:** Puedes eliminar datos específicos como clientes, productos o categorías a través de la interfaz de la aplicación, siempre que no existan dependencias (como ventas asociadas).
-*   **Eliminar tu cuenta:** Para solicitar la eliminación completa de tu cuenta y todos los datos asociados, por favor, contacta con nosotros a través de [Tu correo electrónico de contacto para temas de privacidad].
+*   **Eliminar tu cuenta:** Para solicitar la eliminación completa de tu cuenta y todos los datos asociados, por favor, contacta con nosotros a través de **seller.soporte.app@gmail.com**.
 
 ### 8. Privacidad de los Niños
 
@@ -83,4 +83,4 @@ Se te aconseja que revises esta Política de Privacidad periódicamente para cua
 
 Si tienes alguna pregunta sobre esta Política de Privacidad, puedes contactarnos en:
 
-**[Tu correo electrónico de contacto para temas de privacidad]**
+**seller.soporte.app@gmail.com**
